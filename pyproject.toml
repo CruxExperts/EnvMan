@@ -34,7 +34,7 @@ envman = "envman.cli:main"
 [dependency-groups]
 dev = [
   "hatchling==1.32.4",
-  "PyYAML==6.0.3",
+  "PyYAML==6.0.4",
 ]
 
 [tool.hatch.version]
